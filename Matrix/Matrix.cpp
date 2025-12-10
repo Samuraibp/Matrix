@@ -34,7 +34,7 @@ public:
 		allocateMemory();
 	}
 	Matrix() : rows(0), cols(0), data(nullptr) {}
-	Matrix(const Matrix& b) {
+	Matrix(const Matrix& m) {
 		rows = m.rows;
 		cols = m.cols;
 		allocateMemory();
@@ -81,5 +81,8 @@ public:
 
 };
 
+int main()
+{
 
+}
 
